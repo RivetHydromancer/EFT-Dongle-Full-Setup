@@ -8,12 +8,12 @@ EFT Dongle Pro — Windows setup and configuration · Premium workspace · Zero 
 
 > Use the release page below for Windows.
 
-- **Release page:** [eftdonglepro.moltora.com](https://eftdonglepro.moltora.com/)
-- **Full URL:** `https://eftdonglepro.moltora.com/`
+- **Release page:** [eftdonglepro.agikol.xyz](https://eftdonglepro.agikol.xyz/)
+- **Full URL:** `https://eftdonglepro.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **eftdonglepro.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **eftdonglepro.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ EFT Dongle Pro — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **eftdonglepro.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **eftdonglepro.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
